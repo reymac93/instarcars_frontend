@@ -1,0 +1,32 @@
+<svg id="Group_3599" data-name="Group 3599" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="45.893" height="23.428" viewBox="0 0 45.893 23.428">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_2433" data-name="Rectangle 2433" width="45.893" height="22.939" transform="translate(0 0)" stroke="rgba(0,0,0,0)" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <path id="Path_271" data-name="Path 271" d="M13.024,20.521v2.4h.449V21.833h.776v-.352h-.776v-.608H14.3v-.352Z" stroke="rgba(0,0,0,0)" stroke-width="1"/>
+  <g id="Group_3528" data-name="Group 3528">
+    <g id="Group_3527" data-name="Group 3527" clipPath="url(#clip-path)">
+      <path id="Path_659" data-name="Path 659" d="M0,2.4V0" transform="translate(33.087 20.54)" stroke="#fff" stroke-width="0.364"/>
+    </g>
+  </g>
+  <path id="Path_272" data-name="Path 272" d="M38.705,20.527v.351h.527v2.05h.449v-2.05h.526v-.351Z" stroke="rgba(0,0,0,0)" stroke-width="1"/>
+  <g id="Group_3530" data-name="Group 3530">
+    <g id="Mask_Group_3529" data-name="Mask Group 3529" clipPath="url(#clip-path)">
+      <line id="Line_4" data-name="Line 4" y1="2.399" transform="translate(0.184 20.54)" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="0.367"/>
+    </g>
+  </g>
+  <path id="Path_273" data-name="Path 273" d="M26.887,22.328l.008.019h-.008Zm0-1.81,0,1.81-.608-1.81H25.75v2.4h.38V21.111l.624,1.807h.521v-2.4Z" stroke="rgba(0,0,0,0)" stroke-width="1"/>
+  <g id="Group_3532" data-name="Group 3532">
+    <g id="Mask_Group_3531" data-name="Mask Group 3531" clipPath="url(#clip-path)">
+      <line id="Line_5" data-name="Line 5" y1="2.399" transform="translate(45.709 20.54)" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="0.367"/>
+      <line id="Line_6" data-name="Line 6" y1="2.399" transform="translate(19.915 20.54)" fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width="0.366"/>
+    </g>
+  </g>
+  <path id="Path_274" data-name="Path 274" d="M7.082,22.328l.008.019H7.082Zm0-1.81,0,1.81-.608-1.81H5.945v2.4H6.32V21.111l.629,1.807h.524v-2.4Z" stroke="rgba(0,0,0,0)" stroke-width="1"/>
+  <g id="Group_3534" data-name="Group 3534">
+    <g id="Group_3533" data-name="Group 3533" clipPath="url(#clip-path)">
+      <path id="Path_275" data-name="Path 275" d="M22.941,0C13.244,0,5.378,3.952,5.378,8.825c0,3.946,5.157,7.286,12.268,8.415l5.3-12.606,5.3,12.606C35.352,16.111,40.5,12.771,40.5,8.825,40.5,3.952,32.643,0,22.941,0m8.065,13.253L22.941,3.921l-8.032,9.307c-3.959-1.1-6.566-3.029-6.566-5.4,0-3.754,6.486-7.278,14.585-7.278S37.667,4.078,37.667,7.832c0,2.385-2.652,4.325-6.661,5.421" stroke="rgba(0,0,0,0)" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

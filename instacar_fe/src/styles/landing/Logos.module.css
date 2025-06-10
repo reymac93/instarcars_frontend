@@ -1,0 +1,290 @@
+.demo-btn-container {
+  background: linear-gradient(90deg, #107cfe, #2139ba) padding-box;
+}
+
+.demo-btn-container:hover {
+  background-color: #2139ba;
+}
+
+.demo-btn {
+  width: 266px;
+  height: 54px;
+  background: linear-gradient(#131317, #131317) padding-box;
+}
+
+.demo-btn:hover::before {
+  width: 532px;
+  height: 120px;
+  left: -266px;
+  top: -60px;
+  background-image: radial-gradient(#107cfe 0%, #131317 80%);
+  animation: demo-btn-rotate 2.5s infinite linear;
+}
+
+@keyframes demo-btn-rotate {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  25% {
+    transform: translate(0, 54px);
+  }
+
+  50% {
+    transform: translate(260px, 54px);
+  }
+
+  75% {
+    transform: translate(260px, 0);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.demo-btn:hover::after {
+  width: calc(266px - 4px);
+  height: calc(54px - 4px);
+  content: "Dealers - Book a free demo";
+  background: linear-gradient(#131317, #131317) padding-box;
+}
+
+
+
+
+/* standard button circle frame */
+.demo-btn-kaia-container {
+  background: linear-gradient(90deg, #107cfe, #2139ba) padding-box;
+}
+
+.demo-btn-kaia-container:hover {
+  background-color: #2139ba;
+}
+
+.demo-btn-kaia {
+  width: 266px;
+  height: 54px;
+  background: linear-gradient(#131317, #131317) padding-box;
+}
+
+.demo-btn-kaia:hover::before {
+  width: 532px;
+  height: 120px;
+  left: -266px;
+  top: -60px;
+  background-image: radial-gradient(#107cfe 0%, #131317 80%);
+  animation: demo-btn-kaia-rotate 2.5s infinite linear;
+}
+
+@keyframes demo-btn-kaia-rotate {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  25% {
+    transform: translate(0, 54px);
+  }
+
+  50% {
+    transform: translate(260px, 54px);
+  }
+
+  75% {
+    transform: translate(260px, 0);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.demo-btn-kaia:hover::after {
+  width: calc(266px - 4px);
+  height: calc(54px - 4px);
+  content: "Try Kaia for free";
+  background: linear-gradient(#131317, #131317) padding-box;
+}
+
+
+/* learn more  button circle frame */
+.demo-btn-learn-container {
+  background: linear-gradient(90deg, #107cfe, #2139ba) padding-box;
+}
+
+.demo-btn-learn-container:hover {
+  background-color: #2139ba;
+}
+
+.demo-btn-learn {
+  width: 266px;
+  height: 54px;
+  background: linear-gradient(#131317, #131317) padding-box;
+}
+
+.demo-btn-learn:hover::before {
+  width: 532px;
+  height: 120px;
+  left: -266px;
+  top: -60px;
+  background-image: radial-gradient(#107cfe 0%, #131317 80%);
+  animation: demo-btn-kaia-rotate 2.5s infinite linear;
+}
+
+@keyframes demo-btn-kaia-rotate {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  25% {
+    transform: translate(0, 54px);
+  }
+
+  50% {
+    transform: translate(260px, 54px);
+  }
+
+  75% {
+    transform: translate(260px, 0);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.demo-btn-learn:hover::after {
+  width: calc(266px - 4px);
+  height: calc(54px - 4px);
+  content: " ";
+  background: linear-gradient(#131317, #131317) padding-box;
+}
+
+
+/* end standard button  */
+.gradient-btn-hover-container {
+  background: linear-gradient(90deg, #107cfe, #2139ba) padding-box;
+}
+
+.gradient-btn-hover-container:hover {
+  background-color: #2139ba;
+}
+
+.gradient-btn-hover {
+  width: 180px;
+  height: 43px;
+  background: linear-gradient(#131317, #131317) padding-box;
+}
+
+.gradient-btn-hover:hover::before {
+  width: 360px;
+  height: 90px;
+  left: -180px;
+  top: -47px;
+  background-image: radial-gradient(#107cfe 0%, #131317 80%);
+  animation: gradient-btn-hover-rotate 2.5s infinite linear;
+}
+
+@keyframes gradient-btn-hover-rotate {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  25% {
+    transform: translate(0, 43px);
+  }
+
+  50% {
+    transform: translate(176px, 43px);
+  }
+
+  75% {
+    transform: translate(176px, 0);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.gradient-btn-hover:hover::after {
+  width: calc(180px - 4px);
+  height: calc(43px - 4px);
+  content: "Start with this...";
+  background: linear-gradient(#131317, #131317) padding-box;
+}
+
+.infinite-section {
+  display: flex;
+
+  animation: swipe 50s linear infinite backwards;
+  /* filter: invert(93%) sepia(6%) saturate(144%) hue-rotate(163deg)
+    brightness(82%) contrast(89%); */
+}
+
+.overflowVisible {
+  overflow-x: visible !important;
+}
+
+@keyframes swipe {
+  0% {
+    transform: translate(0%);
+  }
+
+  100% {
+    transform: translate(-100%);
+  }
+}
+
+@property --bg-angle {
+  inherits: false;
+  initial-value: 0deg;
+  syntax: "<angle>";
+}
+
+@keyframes spin {
+  to {
+    --bg-angle: 180deg;
+  }
+}
+
+/* .gradient-border {
+  --borderWidth: 3px;
+  background: #1d1f20;
+
+  
+}
+.gradient-border:after {
+  content: "";
+  position: absolute;
+  top: calc(-1 * var(--borderWidth));
+  left: calc(-1 * var(--borderWidth));
+  height: calc(100% + var(--borderWidth) * 2);
+  width: calc(100% + var(--borderWidth) * 2);
+  background: linear-gradient(
+    60deg,
+    #f79533,
+    #f37055,
+    #ef4e7b,
+    #a166ab,
+    #5073b8,
+    #1098ad,
+    #07b39b,
+    #6fba82
+  );
+  border-radius: calc(2 * var(--borderWidth));
+  z-index: -1;
+  animation: animatedgradient 3s ease alternate infinite;
+  background-size: 300% 300%;
+} */
+/* @keyframes animatedgradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+} */

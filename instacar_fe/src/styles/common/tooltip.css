@@ -1,0 +1,31 @@
+.toolTip {
+  z-index: 99;
+  display: none;
+}
+.toolTipImage:hover .toolTip {
+  display: block; /* Show tooltip on hover */
+}
+.gradientToolTip {
+  background: transparent linear-gradient(79deg, #0869e1 13%, #0064e0 87%) 0% 0%
+    no-repeat padding-box;
+}
+.arrowToolTip {
+  width: 10px;
+  height: 10px;
+  background-color: #0869e1;
+  position: absolute;
+  z-index: 0;
+  rotate: 45deg;
+  left: 21px;
+  top: 16px;
+  border-radius: 1px;
+  z-index: -1;
+}
+.toolTipImage:hover .toolTip {
+  z-index: 99;
+}
+
+.dark .belowIcon {
+  filter: invert(1);
+  filter: brightness(2000%);
+}
